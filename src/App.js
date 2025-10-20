@@ -1,23 +1,24 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import "./App.css";
+import AddTask from "./components/AddTask";
+import ListTask from "./components/ListTask";
 
 function App() {
   return (
     <div className="App">
       <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+        <img
+          src="https://cdn-icons-png.flaticon.com/512/942/942748.png"
+          alt="todo icon"
+          className="App-logo"
+        />
+        <h1>ToDo App <span>(Redux)</span></h1>
       </header>
+
+      <main className="App-body">
+        <AddTask />
+        <ListTask />
+      </main>
     </div>
   );
 }
